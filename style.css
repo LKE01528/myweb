@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "微软雅黑", PingFang SC, sans-serif;
+}
+body {
+    background: #f8f8f8;
+    color: #333;
+    line-height: 1.6;
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+.hide { display: none !important; }
+.btn {
+    display: inline-block;
+	background: #ff7d00;
+	color: #fff;
+	border: none;
+	border-radius: 8px;
+	padding: 12px 24px;
+	font-size: 16px;
+	font-weight: bold;
+	cursor: pointer;
+	transition: all 0.3s ease;
+}
+.btn:hover {
+	background: #ff9f38;
+	transform: scale(1.03);
+}
+.btn:disabled {
+	background: #ccc;
+	cursor: not-allowed;
+	transform: scale(1);
+}
+.section { padding: 60px 0; }
+.section-title {
+	text-align: center;
+	margin-bottom: 40px;
+}
+.section-title h2 {
+	font-size: 28px;
+	margin-bottom: 10px;
+}
+.section-title h2 span { color: #ff7d00; }
+.section-title p { color: #666; font-size: 15px; }
+
+/* 导航栏 */
+.header {
+	position: sticky;
+	top: 0;
+	background: #fff;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+	z-index: 99;
+	padding: 15px 0;
+}
+.header .container {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.logo {
+	font-size: 22px;
+	font-weight: bold;
+	color: #ff7d00;
+}
+.nav a {
+	margin-left: 25px;
+	font-size: 15px;
+}
+.nav a:hover { color: #ff7d00; }
+
+/* 横幅 */
+.banner {
+	background: linear-gradient(to right, #ff7d00, #ff9f38);
+	color: #fff;
+	text-align: center;
+	padding: 80px 0;
+}
+.banner h1 { font-size: 32px; margin-bottom: 20px; }
+.banner p {
+	font-size: 18px;
+	margin-bottom: 30px;
+	max-width: 600px;
+	margin-left: auto;
+	margin-right: auto;
+}
+.banner .btn {
+	background: #fff;
+	color: #ff7d00;
+}
+
+/* 图片教程区 */
+.img-teach-list {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: 20px;
+}
+.img-item {
+	background: #fff;
+	padding: 15px;
+	border-radius: 10px;
+	box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+	text-align: center;
+}
+.img-item img {
+	width: 100%;
+	height: auto;
+	border-radius: 8px;
+	margin-bottom: 15px;
+}
+.img-item p { font-size: 15px; font-weight: 500; }
+
+/* 上传区 */
+.upload-area { background: #fff9f2; }
+.upload-box {
+	background: #fff;
+	padding: 30px;
+	border-radius: 10px;
+	box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+	text-align: center;
+	max-width: 700px;
+	margin: 0 auto;
+}
+.upload-preview {
+	width: 100%;
+	height: 300px;
+	border: 2px dashed #ccc;
+	border-radius: 8px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-bottom: 25px;
+}
+.preview-img {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+}
+.upload-tips { color: #999; }
+.upload-tips span {
+	font-size: 16px;
+	display: block;
+	margin-bottom: 8px;
+}
+.upload-tips p { font-size: 13px; }
+.select-btn { margin-right: 15px; }
+.status-text {
+	margin-top: 20px;
+	font-size: 15px;
+	height: 22px;
+	line-height: 22px;
+}
+/* ✅ 新增：备用提示文字样式 醒目不刺眼 */
+.help-tip {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #ff7d00; /* 和主题色一致，醒目 */
+    font-weight: 500;
+}
+
+/* 福利展示区（仅红包福利） */
+.welfare-box {
+	display: flex;
+	justify-content: center;
+}
+.welfare-item {
+	background: #fff;
+	padding: 40px 80px;
+	border-radius: 10px;
+	box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+	text-align: center;
+	font-size: 20px;
+	font-weight: bold;
+	color: #ff7d00;
+}
+
+/* 页脚 */
+.footer {
+	background: #333;
+	color: #fff;
+	text-align: center;
+	padding: 30px 0;
+	margin-top: 30px;
+}
+.footer p { font-size: 14px; }
+
+/* 手机响应式适配 */
+@media (max-width: 768px) {
+	.header .container { flex-direction: column; gap:10px; }
+	.nav a { margin:0 12px; }
+	.banner h1 { font-size:24px; }
+	.banner p { font-size:16px; }
+	.section-title h2 { font-size:24px; }
+	.upload-preview { height:220px; }
+	.select-btn { margin-right:0; margin-bottom:10px; }
+	.welfare-item { padding: 30px 50px; font-size: 18px; }
+    /* 手机端提示文字适配 */
+    .help-tip { font-size: 13px; }
+}

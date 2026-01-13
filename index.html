@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>福利领取中心 - 红包福利领取</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo"><span>福利领取中心</span></div>
+            <nav class="nav">
+                <a href="#home">首页</a>
+                <a href="#img-teach">图文教程</a>
+                <a href="#upload-area">上传领取</a>
+                <a href="#welfare-list">福利说明</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="banner" id="home">
+        <div class="container">
+            <h1>官方福利 · 红包免费领取</h1>
+            <p>上传凭证图片，审核通过即可领取红包福利，步骤简单，人人可参与</p>
+            <a href="#upload-area" class="btn">立即上传领取</a>
+        </div>
+    </section>
+
+    <section class="img-teach section" id="img-teach">
+        <div class="container">
+            <div class="section-title">
+                <h2>图文分步 <span>教学指南</span></h2>
+                <p>三步完成红包领取，清晰图解，一看就会</p>
+            </div>
+            <div class="img-teach-list">
+                <div class="img-item">
+                    <img src="./teach_img1.jpg" alt="领取步骤1">
+                    <p>步骤①：准备好福利领取凭证</p>
+                </div>
+                <div class="img-item">
+                    <img src="./teach_img2.jpg" alt="领取步骤2">
+                    <p>步骤②：上传凭证图片</p>
+                </div>
+                <div class="img-item">
+                    <img src="./teach_img3.jpg" alt="领取步骤3">
+                    <p>步骤③：联系客服领取红包福利</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="upload-area section" id="upload-area">
+        <div class="container">
+            <div class="section-title">
+                <h2>凭证图片 <span>上传领取</span></h2>
+                <p>支持JPG/PNG格式，单张≤5MB，上传后自动预览</p>
+            </div>
+            <div class="upload-box">
+                <div class="upload-preview">
+                    <img id="previewImg" src="" alt="预览图" class="preview-img hide">
+                    <div id="uploadTips" class="upload-tips">
+                        <span>点击选择图片 或 拖拽图片到此处</span>
+                        <p>支持格式：JPG/PNG/JPEG | 最大5MB</p>
+                    </div>
+                </div>
+                <input type="file" id="fileInput" accept="image/jpg,image/jpeg,image/png" hidden>
+                <button type="button" id="selectBtn" class="btn select-btn">选择图片</button>
+                <button type="button" id="uploadBtn" class="btn upload-btn" disabled>确认上传 领取红包</button>
+                <div id="statusText" class="status-text"></div>
+          
+                <p class="help-tip">如果上传遇到问题，请直接打开闲鱼APP联系客服领取</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="welfare-list section" id="welfare-list">
+        <div class="container">
+            <div class="section-title">
+                <h2>可领取 <span>福利说明</span></h2>
+                <p>上传图片后，联系闲鱼app客服即可领取红包福利</p>
+                        <a href="https://www.goofish.com" target="_blank" style="display: inline-block; padding: 12px 30px; background: #FF7D00; color: #fff; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 16px; margin:0 0 20px 0;">点击联系客服领取</a>
+            </div>
+            <div class="welfare-box">
+                <div class="welfare-item">可领取红包福利</div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>福利领取中心 © 2026 版权所有</p>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
